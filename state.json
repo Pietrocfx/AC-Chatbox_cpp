@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-11-26T00:00:00-0300",
+  "devices": [
+    {
+      "id": "ac_sala_101",
+      "aliases": ["sala 101", "laboratório"],
+      "brand": "Samsung",
+      "desired":  { "power": "off", "mode": "cool", "setpoint_c": 24, "fan": "auto" },
+      "reported": { "power": "off", "mode": "cool", "setpoint_c": 24, "fan": "auto", "room_temp_c": 26.1, "online": true },
+      "meta": { "power_changed_at": 0 }
+    },
+    {
+      "id": "ac_sala_102",
+      "aliases": ["sala 102", "sala de reunião"],
+      "brand": "LG",
+      "desired":  { "power": "off", "mode": "cool", "setpoint_c": 23, "fan": "auto" },
+      "reported": { "power": "off", "mode": "cool", "setpoint_c": 23, "fan": "auto", "room_temp_c": 25.4, "online": true },
+      "meta": { "power_changed_at": 0 }
+    }
+  ]
+}
